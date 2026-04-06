@@ -1,0 +1,17 @@
+{
+  "name": "boost dependencies",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-config",
+    "boost-core",
+    "boost-function",
+    "boost-graph",
+    "boost-iterator",
+    "boost-lexical-cast",
+    "boost-mpl",
+    "boost-preprocessor",
+    "boost-smart-ptr",
+    "boost-static-assert",
+    "boost-align"
+  ]
+}
